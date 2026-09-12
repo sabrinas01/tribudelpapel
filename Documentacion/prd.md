@@ -30,12 +30,20 @@
 
 ## 3. Requerimientos Funcionales (Módulos del MVP)
 
+### 3.0. Módulo 0: Autenticación
+
+* **RF-0.1 (Registro):** Alta de cuenta con manejo explícito de caso exitoso y caso fallido.
+* **RF-0.2 (Inicio de sesión):** Login con email/usuario y contraseña.
+* **RF-0.3 (Recuperación de contraseña):** Flujo de recuperación con confirmación de éxito y validación de coincidencia de contraseñas.
+* **RF-0.4 (Verificación en dos pasos - 2FA):** Verificación por número de teléfono: ingreso del número (con manejo de error), recepción de PIN e ingreso de PIN (con manejo de error).
+
 ### 3.1. Módulo 1: Catálogo & Navegación Principal (Home)
 
 * **RF-1.1 (Barra de Búsqueda):** Input de búsqueda superior tipo *Sticky Bar* con soporte para búsqueda en tiempo real por nombre de producto o palabra clave.
 * **RF-1.2 (Filtros de Categoría):** Carrusel horizontal deslizable con botones de píldora (*Filter Chips*) para filtrado plano directo ([Todos], [Cuadernos], [Escritura], [Arte], etc.).
 * **RF-1.3 (Grilla de Productos):** Layout de 2 columnas para mobile con tarjetas redondeadas que muestran: foto, título, precio y un botón iconográfico de adición rápida al carrito en color primario (`#54DBC7`).
 * **RF-1.4 (Navegación Inferior):** *Bottom Navigation Bar* fija con 4 accesos: **Inicio**, **Buscar**, **Favoritos** y **Carrito**.
+* **RF-1.5 (Carrusel de Home):** Sección destacada con carrusel de productos más vendidos y testimonios de clientes.
 
 ### 3.2. Módulo 2: Detalle del Producto (PDP)
 
@@ -56,3 +64,10 @@
 * **RNF-1 (Usabilidad y Accesibilidad):** Todas las áreas de toque (*touch targets*) deben cumplir con la norma de diseño mobile de al menos **48x48px**.
 * **RNF-2 (Performance):** Tiempo de respuesta e interactividad de la interfaz inferior a 2 segundos en conexiones móviles.
 * **RNF-3 (Estructura de Componentes):** Nombres de componentes y variables de diseño en Figma sincronizados con los tokens del proyecto.
+
+---
+
+## 5. Referencias
+
+* **[UI Kit](ui-kit.md):** sistema de diseño completo (colores, tipografía, componentes).
+* **[Inventario de pantallas](inventario-pantallas.md):** relevamiento del prototipo en Figma, incluye el detalle del flujo de autenticación/2FA.

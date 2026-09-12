@@ -30,6 +30,18 @@ A continuación se detallan las capacidades que el sistema debe proveer, organiz
 
 | Módulo | Código | Descripción del Requerimiento |
 | --- | --- | --- |
+| **Autenticación** | RF-0.1 | El sistema permitirá el registro de una nueva cuenta, contemplando de forma explícita los casos de registro exitoso y fallido.
+
+ |
+|  | RF-0.2 | El sistema permitirá el inicio de sesión de usuarios ya registrados.
+
+ |
+|  | RF-0.3 | El sistema proveerá un flujo de recuperación de contraseña, incluyendo la validación de coincidencia de contraseñas y la confirmación de recuperación exitosa.
+
+ |
+|  | RF-0.4 | El sistema implementará verificación en dos pasos (2FA) por número de teléfono: ingreso del número (con manejo de error), recepción de un PIN por ese medio, e ingreso del PIN (con manejo de error).
+
+ |
 | **Home y Catálogo** | RF-1.1 | Se implementará un input de búsqueda superior tipo *Sticky Bar* que soporte búsqueda en tiempo real por nombre de producto o palabra clave.
 
  |
@@ -40,6 +52,9 @@ A continuación se detallan las capacidades que el sistema debe proveer, organiz
 
  |
 |  | RF-1.4 | La vista principal incluirá una barra de navegación inferior fija (*Bottom Navigation Bar*) con cuatro accesos: Inicio, Buscar, Favoritos y Carrito.
+
+ |
+|  | RF-1.5 | La pantalla de Inicio incluirá un carrusel destacado de productos más vendidos y testimonios de clientes.
 
  |
 | **Detalle de Producto (PDP)** | RF-2.1 | La ficha del artículo presentará una galería de imágenes en formato carrusel horizontal apoyada por un indicador visual de puntos.
@@ -96,3 +111,10 @@ A continuación se detallan las capacidades que el sistema debe proveer, organiz
 
 * 
 **Colores Neutros:** La paleta se completará con los valores `#FFFFFF`, `#F8F9FA` y `#1A1D20` para aplicarse en fondos de tarjetas, superficies generales y textos de alto contraste.
+
+---
+
+## 6. Referencias
+
+* **[UI Kit](ui-kit.md):** especificación completa del sistema de diseño (tipografía, estados de componentes, tarjeta de producto).
+* **[Inventario de pantallas](inventario-pantallas.md):** relevamiento del prototipo en Figma, con el detalle de todas las pantallas del flujo de autenticación/2FA.
